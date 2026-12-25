@@ -43,6 +43,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Das Baumenü nennt den Grund](bilder/gruende.jpg)
 
+### Tiere und ein Tierbuch
+
+![Ein Hund ist neu im Tierbuch](bilder/tiere.jpg)
+
 ### Jeden Tag etwas Neues
 
 ![Ein Wanderhändler ist da](bilder/haendler.jpg)
