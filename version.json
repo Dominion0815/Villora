@@ -1,12 +1,12 @@
 {
-  "tag_name": "v1.17",
-  "body": "## Neu in dieser Version\n\n- Wege lassen sich jetzt auch durch Baumreihen bauen, die Bäume werden dabei gefällt\n- Liegt schon ein Weg dazwischen, schließt der neue Weg dort an, statt gar nicht gebaut zu werden\n- Die Schürferhütte lässt sich nur noch dort bauen, wo Berge in Reichweite sind. Steht eine schon zu weit weg, sagt sie das jetzt, statt „Alles erkundet“ zu melden\n- Der Updater kommt nicht mehr so leicht ins Stocken und nennt den Grund, wenn doch etwas nicht klappt\n- Neues Symbol für den Knopf, der die freien Bauplätze zeigt: ein Haus mit Hammer\n- Der Knopf mit der Diskette neben der Karte ist wieder weg: Villora speichert von selbst. Wer ein zweites Dorf aufheben möchte, findet die Plätze im Menü unter „Spielstände“\n- Auf dem Titelbildschirm steht jetzt unten rechts klein die Versionsnummer\n\n## Installieren\n\n`Villora-1.17.apk` auf dem Handy herunterladen (ab Android 7.0) und öffnen. Eine ältere Version wird dabei aktualisiert, der Spielstand sollte erhalten bleiben.\n\nSHA-256: `39d31eea5624e929479981c7e2661b44afd554a33fa3f00eb151fa3b66d1b5e6`\n",
+  "tag_name": "v1.18",
+  "body": "## Neu in dieser Version\n\n- Höfe bekommen jetzt auch neben Fahnen Felder und stehen nicht mehr untätig herum, obwohl ringsum Wiese ist\n- Das Baumenü warnt, wenn ein Gebäude an der gewählten Stelle nichts zu tun hätte: ein Fischer ohne Wasser, ein Steinbruch ohne Felsen, ein Hof ohne Platz für Felder\n- Gehen die Bretter aus, bevor ein Sägewerk steht, bringen Reisende welche vorbei. Vorher ging es dann nicht mehr weiter\n- Betriebe ohne Wegeanschluss sagen das jetzt auch, statt „Wartet auf Nachschub“ oder „Lager voll“ zu melden\n- „Wer bekommt es zuerst“ gilt jetzt auch für Waren, die frisch vom Erzeuger kommen\n- Vor dem Entfernen eines Wegs fragt das Spiel nach, wenn dadurch Gebäude den Anschluss verlieren\n- Seefahrt: Schiffe steuern zuerst fremde Ufer an, zwei Schiffe fahren nicht mehr zum selben Ufer, und eine Expedition lässt sich absagen, solange das Schiff noch im Hafen liegt\n- Das letzte Lager einer Siedlung in Übersee lässt sich nicht mehr versehentlich abreißen\n- Waren, zu denen kein Weg führt, halten den Rest des Dorfs nicht mehr auf\n- Der Ballonhändler kauft nichts mehr ein, wovon das Lager schon voll ist\n- Wohnhäuser abreißen und neu bauen bringt keine zusätzlichen Siedler mehr\n\n## Installieren\n\n`Villora-1.18.apk` auf dem Handy herunterladen (ab Android 7.0) und öffnen. Eine ältere Version wird dabei aktualisiert, der Spielstand sollte erhalten bleiben.\n\nSHA-256: `32ec65268d11619a90c45e02e861c96d1ac8238da6694d20303a51f3424c67e4`\n",
   "assets": [
     {
-      "name": "Villora-1.17.apk",
-      "browser_download_url": "https://github.com/Dominion0815/Villora/releases/download/v1.17/Villora-1.17.apk",
-      "size": 709935,
-      "digest": "sha256:39d31eea5624e929479981c7e2661b44afd554a33fa3f00eb151fa3b66d1b5e6"
+      "name": "Villora-1.18.apk",
+      "browser_download_url": "https://github.com/Dominion0815/Villora/releases/download/v1.18/Villora-1.18.apk",
+      "size": 714031,
+      "digest": "sha256:32ec65268d11619a90c45e02e861c96d1ac8238da6694d20303a51f3424c67e4"
     }
   ]
 }
