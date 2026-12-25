@@ -74,6 +74,7 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 - Automatisches Speichern, drei eigene Speicherplätze und das Dorf als Datei zum Sichern und Mitnehmen
 - Hilfen beim Bauen: gute Plätze zeigen, Schritt zurücknehmen, Engpässe erklärt
 - Tageszeiten, Jahreszeiten und Wetter
+- Eigene Musik für jede Jahreszeit, die Nacht und jedes Fest
 - Zusammen spielen: 2 bis 4 Geräte im selben WLAN oder Hotspot, mit Besuchen, Tausch, gemeinsamem Bauwerk und Festen
 - Komplett offline spielbar, Internet nur für die Suche nach Updates
 - 15 Sprachen, automatisch nach Gerätesprache: Englisch, Chinesisch, Hindi, Spanisch, Arabisch, Französisch, Bengalisch,
