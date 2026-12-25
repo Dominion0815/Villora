@@ -55,6 +55,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Blütenfest, Sommerfest, Erntedank und Lichterfest](bilder/feste.jpg)
 
+### Sechs Landschaften
+
+![Dünenküste im Sommer, Nordland im Winter, im Frühling und bei Nacht](bilder/landschaften.jpg)
+
 ### Jeden Tag etwas Neues
 
 ![Ein Wanderhändler ist da](bilder/haendler.jpg)
@@ -64,7 +68,7 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 ## Das steckt drin
 
 - 49 Gebäude, 28 Waren und 8 Dekorationen
-- Geschichte in 12 Kapiteln und freies Spiel mit 4 Kartentypen
+- Geschichte in 12 Kapiteln und freies Spiel mit 6 Landschaften
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
 - Kleine Ereignisse im Dorf und jeden Tag drei neue Aufgaben mit Belohnung
 - Automatisches Speichern, drei eigene Speicherplätze und das Dorf als Datei zum Sichern und Mitnehmen
