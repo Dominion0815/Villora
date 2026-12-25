@@ -31,11 +31,18 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Zu Besuch im Nachbardorf](bilder/besuch.jpg)
 
+### Jeden Tag etwas Neues
+
+![Ein Wanderhändler ist da](bilder/haendler.jpg)
+
+![Drei Aufgaben für heute](bilder/heute.jpg)
+
 ## Das steckt drin
 
 - 42 Gebäude, 23 Waren und 8 Dekorationen
 - Geschichte in 8 Kapiteln und freies Spiel mit 4 Kartentypen
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
+- Kleine Ereignisse im Dorf und jeden Tag drei neue Aufgaben mit Belohnung
 - Automatisches Speichern, drei eigene Speicherplätze und das Dorf als Datei zum Sichern und Mitnehmen
 - Hilfen beim Bauen: gute Plätze zeigen, Schritt zurücknehmen, Engpässe erklärt
 - Tageszeiten, Jahreszeiten und Wetter
