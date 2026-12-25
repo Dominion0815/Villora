@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 – 2026-12-25
+
+- Villora findet neue Versionen jetzt selbst: Auf dem Titelbildschirm erscheint dann ein goldener Knopf
+- Neue Versionen lassen sich direkt im Spiel laden und installieren, das Dorf bleibt erhalten
+- In den Einstellungen: Versionsnummer, Suche von Hand und ein Schalter für die tägliche Suche
+- Dafür braucht die App jetzt Internetzugriff. Gespielt wird weiterhin komplett offline
+- Auf Tablets nutzen Fenster und kleine Karte jetzt den größeren Bildschirm
+
 ## 2.0.0 – 2026-12-25
 
 - Neuer Stil: Das ganze Spiel sieht aus wie ein handgemaltes PC-Spiel der 90er
