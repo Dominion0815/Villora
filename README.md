@@ -39,6 +39,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Der Dorfladen beliefert die Häuser](bilder/laden.jpg)
 
+### Klare Gründe beim Bauen
+
+![Das Baumenü nennt den Grund](bilder/gruende.jpg)
+
 ### Jeden Tag etwas Neues
 
 ![Ein Wanderhändler ist da](bilder/haendler.jpg)
