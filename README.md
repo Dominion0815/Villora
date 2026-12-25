@@ -10,7 +10,8 @@ Dorf bauen, Wege legen, Waren liefern und Inseln entdecken, ohne Krieg und ohne 
 1. Auf der Release-Seite die Datei `Villora-….apk` auf dem Handy herunterladen (ab Android 7.0).
 2. Datei öffnen und die Installation aus dieser Quelle erlauben, wenn Android danach fragt.
 
-Neue Versionen einfach über die alte installieren, der Spielstand sollte erhalten bleiben. Was neu ist, steht im [Changelog](CHANGELOG.md).
+Ab Version 2.1.0 meldet das Spiel neue Versionen selbst und installiert sie auf Wunsch. Ältere Versionen einfach überinstallieren,
+der Spielstand sollte erhalten bleiben. Was neu ist, steht im [Changelog](CHANGELOG.md).
 
 ## Bilder aus dem Spiel
 
@@ -28,14 +29,14 @@ Neue Versionen einfach über die alte installieren, der Spielstand sollte erhalt
 - Geschichte in 8 Kapiteln und freies Spiel mit 4 Kartentypen
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
 - Tageszeiten, Jahreszeiten und Wetter
-- Komplett offline, ohne Berechtigungen
+- Komplett offline spielbar, Internet nur für die Suche nach Updates (abschaltbar)
 - 15 Sprachen, automatisch nach Gerätesprache: Englisch, Chinesisch, Hindi, Spanisch, Arabisch, Französisch, Bengalisch,
   Portugiesisch, Russisch, Indonesisch, Urdu, Deutsch, Japanisch, Marathi und Vietnamesisch
 
 ## In English
 
 Villora is a cozy, peaceful settlement builder for Android with hand-painted 90s PC style graphics. No war, no time pressure,
-fully offline, no permissions, 15 languages. [Download the latest APK](https://tny.lv/villora) (Android 7.0+).
+playable offline (the internet is only used to look for updates), 15 languages. [Download the latest APK](https://tny.lv/villora) (Android 7.0+).
 
 ## Lizenzen
 
