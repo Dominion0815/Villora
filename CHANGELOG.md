@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.13 – 2026-12-25
+
+- Erste Version, die über den Updater im Spiel kommt. Am Spiel selbst hat sich nichts geändert
+
 ## 1.12 – 2026-12-25
 
 - Neue Zählung: Villora geht ab jetzt in kleinen Schritten weiter, nach 1.12 kommt 1.13. Die 1.12 ist neuer als 2.0.0 und 2.1.0
