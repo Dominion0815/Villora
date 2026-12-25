@@ -1,3 +1,5 @@
+<img src="bilder/icon.png" width="112" alt="Icon von Villora">
+
 # Villora
 
 ![Titelbildschirm von Villora](bilder/titel.jpg)
@@ -11,7 +13,7 @@ Dorf bauen, Wege legen, Waren liefern und Inseln entdecken, ohne Krieg und ohne 
 2. Datei öffnen und die Installation aus dieser Quelle erlauben, wenn Android danach fragt.
 
 Ab Version 1.12 meldet das Spiel neue Versionen selbst und installiert sie auf Wunsch. Wer noch 2.0.0 oder 2.1.0 hat (alte Zählung), installiert die 1.12 einmal von Hand darüber,
-der Spielstand sollte erhalten bleiben. Was neu ist, steht im [Changelog](CHANGELOG.md).
+der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unter [Releases](../../releases).
 
 ## Bilder aus dem Spiel
 
@@ -28,6 +30,7 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht im [Changelog](CHANGE
 - 42 Gebäude, 23 Waren und 8 Dekorationen
 - Geschichte in 8 Kapiteln und freies Spiel mit 4 Kartentypen
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
+- Automatisches Speichern und drei eigene Speicherplätze
 - Tageszeiten, Jahreszeiten und Wetter
 - Komplett offline spielbar, Internet nur für die Suche nach Updates (abschaltbar)
 - 15 Sprachen, automatisch nach Gerätesprache: Englisch, Chinesisch, Hindi, Spanisch, Arabisch, Französisch, Bengalisch,
@@ -37,7 +40,3 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht im [Changelog](CHANGE
 
 Villora is a cozy, peaceful settlement builder for Android with hand-painted 90s PC style graphics. No war, no time pressure,
 playable offline (the internet is only used to look for updates), 15 languages. [Download the latest APK](https://tny.lv/villora) (Android 7.0+).
-
-## Lizenzen
-
-Villora nutzt three.js (MIT-Lizenz), siehe [LIZENZEN.md](LIZENZEN.md).
