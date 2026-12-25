@@ -31,6 +31,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Zu Besuch im Nachbardorf](bilder/besuch.jpg)
 
+### Eine Geschichte in zwölf Kapiteln
+
+![Kapitel 10 beginnt im Schnee](bilder/kapitel.jpg)
+
 ### Schönes für die Häuser
 
 ![Der Dorfladen beliefert die Häuser](bilder/laden.jpg)
@@ -44,14 +48,14 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 ## Das steckt drin
 
 - 49 Gebäude, 28 Waren und 8 Dekorationen
-- Geschichte in 8 Kapiteln und freies Spiel mit 4 Kartentypen
+- Geschichte in 12 Kapiteln und freies Spiel mit 4 Kartentypen
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
 - Kleine Ereignisse im Dorf und jeden Tag drei neue Aufgaben mit Belohnung
 - Automatisches Speichern, drei eigene Speicherplätze und das Dorf als Datei zum Sichern und Mitnehmen
 - Hilfen beim Bauen: gute Plätze zeigen, Schritt zurücknehmen, Engpässe erklärt
 - Tageszeiten, Jahreszeiten und Wetter
 - Zusammen spielen: 2 bis 4 Geräte im selben WLAN oder Hotspot, mit Besuchen, Tausch, gemeinsamem Bauwerk und Festen
-- Komplett offline spielbar, Internet nur für die Suche nach Updates (abschaltbar)
+- Komplett offline spielbar, Internet nur für die Suche nach Updates
 - 15 Sprachen, automatisch nach Gerätesprache: Englisch, Chinesisch, Hindi, Spanisch, Arabisch, Französisch, Bengalisch,
   Portugiesisch, Russisch, Indonesisch, Urdu, Deutsch, Japanisch, Marathi und Vietnamesisch
 
