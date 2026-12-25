@@ -47,6 +47,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Ein Hund ist neu im Tierbuch](bilder/tiere.jpg)
 
+### Bewohner mit Namen
+
+![Eine Person wird durchs Dorf begleitet](bilder/bewohner.jpg)
+
 ### Jeden Tag etwas Neues
 
 ![Ein Wanderhändler ist da](bilder/haendler.jpg)
