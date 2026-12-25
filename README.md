@@ -10,7 +10,7 @@ Dorf bauen, Wege legen, Waren liefern und Inseln entdecken, ohne Krieg und ohne 
 1. Auf der Release-Seite die Datei `Villora-….apk` auf dem Handy herunterladen (ab Android 7.0).
 2. Datei öffnen und die Installation aus dieser Quelle erlauben, wenn Android danach fragt.
 
-Ab Version 2.1.0 meldet das Spiel neue Versionen selbst und installiert sie auf Wunsch. Ältere Versionen einfach überinstallieren,
+Ab Version 1.12 meldet das Spiel neue Versionen selbst und installiert sie auf Wunsch. Wer noch 2.0.0 oder 2.1.0 hat (alte Zählung), installiert die 1.12 einmal von Hand darüber,
 der Spielstand sollte erhalten bleiben. Was neu ist, steht im [Changelog](CHANGELOG.md).
 
 ## Bilder aus dem Spiel
