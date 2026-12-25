@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.14 – 2026-12-25
+
+- Auf dem Titelbildschirm steht jetzt „by Dominion“ unter dem Schriftzug
+
 ## 1.13 – 2026-12-25
 
 - Erste Version, die über den Updater im Spiel kommt. Am Spiel selbst hat sich nichts geändert
