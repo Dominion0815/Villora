@@ -1,6 +1,6 @@
-<img src="bilder/icon.png" width="112" alt="Icon von Villora">
+<p align="center"><img src="bilder/icon.png" width="112" alt="Icon von Villora"></p>
 
-# Villora
+<h1 align="center">Villora</h1>
 
 ![Titelbildschirm von Villora](bilder/titel.jpg)
 
