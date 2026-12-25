@@ -1,0 +1,42 @@
+# Villora
+
+![Titelbildschirm von Villora](bilder/titel.jpg)
+
+**Ein gemütliches Aufbauspiel für Android im gemalten Stil der 90er-PC-Spiele.**
+Dorf bauen, Wege legen, Waren liefern und Inseln entdecken, ohne Krieg und ohne Zeitdruck.
+
+## [⬇ Neueste Version herunterladen](https://github.com/Dominion0815/Villora-Releases/releases/latest)
+
+1. Auf der Release-Seite die Datei `Villora-….apk` auf dem Handy herunterladen (ab Android 7.0).
+2. Datei öffnen und die Installation aus dieser Quelle erlauben, wenn Android danach fragt.
+
+Neue Versionen einfach über die alte installieren, der Spielstand sollte erhalten bleiben. Was neu ist, steht im [Changelog](CHANGELOG.md).
+
+## Bilder aus dem Spiel
+
+![Eine gewachsene Stadt am Meer](bilder/stadt.jpg)
+
+| | |
+| --- | --- |
+| ![Hafen und Schiffe](bilder/hafen.jpg)<br>Hafen und Schiffe | ![Winter](bilder/winter.jpg)<br>Winter |
+| ![Nacht](bilder/nacht.jpg)<br>Nacht | ![Dorffest am Abend](bilder/fest.jpg)<br>Dorffest am Abend |
+| ![Baumenü](bilder/bauen.jpg)<br>Baumenü | ![Markt mit Ballonhändler](bilder/markt.jpg)<br>Markt mit Ballonhändler |
+
+## Das steckt drin
+
+- 42 Gebäude, 23 Waren und 8 Dekorationen
+- Geschichte in 8 Kapiteln und freies Spiel mit 4 Kartentypen
+- Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
+- Tageszeiten, Jahreszeiten und Wetter
+- Komplett offline, ohne Berechtigungen
+- 15 Sprachen, automatisch nach Gerätesprache: Englisch, Chinesisch, Hindi, Spanisch, Arabisch, Französisch, Bengalisch,
+  Portugiesisch, Russisch, Indonesisch, Urdu, Deutsch, Japanisch, Marathi und Vietnamesisch
+
+## In English
+
+Villora is a cozy, peaceful settlement builder for Android with hand-painted 90s PC style graphics. No war, no time pressure,
+fully offline, no permissions, 15 languages. [Download the latest APK](https://github.com/Dominion0815/Villora-Releases/releases/latest) (Android 7.0+).
+
+## Lizenzen
+
+Villora nutzt three.js (MIT-Lizenz), siehe [LIZENZEN.md](LIZENZEN.md).
