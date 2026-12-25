@@ -5,7 +5,7 @@
 **Ein gemütliches Aufbauspiel für Android im gemalten Stil der 90er-PC-Spiele.**
 Dorf bauen, Wege legen, Waren liefern und Inseln entdecken, ohne Krieg und ohne Zeitdruck.
 
-## [⬇ Neueste Version herunterladen](https://github.com/Dominion0815/Villora-Releases/releases/latest)
+## [⬇ Neueste Version herunterladen](https://tny.lv/villora)
 
 1. Auf der Release-Seite die Datei `Villora-….apk` auf dem Handy herunterladen (ab Android 7.0).
 2. Datei öffnen und die Installation aus dieser Quelle erlauben, wenn Android danach fragt.
@@ -35,7 +35,7 @@ Neue Versionen einfach über die alte installieren, der Spielstand sollte erhalt
 ## In English
 
 Villora is a cozy, peaceful settlement builder for Android with hand-painted 90s PC style graphics. No war, no time pressure,
-fully offline, no permissions, 15 languages. [Download the latest APK](https://github.com/Dominion0815/Villora-Releases/releases/latest) (Android 7.0+).
+fully offline, no permissions, 15 languages. [Download the latest APK](https://tny.lv/villora) (Android 7.0+).
 
 ## Lizenzen
 
