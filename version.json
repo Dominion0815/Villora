@@ -1,0 +1,12 @@
+{
+  "tag_name": "v1.17",
+  "body": "## Neu in dieser Version\n\n- Wege lassen sich jetzt auch durch Baumreihen bauen, die Bäume werden dabei gefällt\n- Liegt schon ein Weg dazwischen, schließt der neue Weg dort an, statt gar nicht gebaut zu werden\n- Die Schürferhütte lässt sich nur noch dort bauen, wo Berge in Reichweite sind. Steht eine schon zu weit weg, sagt sie das jetzt, statt „Alles erkundet“ zu melden\n- Der Updater kommt nicht mehr so leicht ins Stocken und nennt den Grund, wenn doch etwas nicht klappt\n- Neues Symbol für den Knopf, der die freien Bauplätze zeigt: ein Haus mit Hammer\n- Der Knopf mit der Diskette neben der Karte ist wieder weg: Villora speichert von selbst. Wer ein zweites Dorf aufheben möchte, findet die Plätze im Menü unter „Spielstände“\n- Auf dem Titelbildschirm steht jetzt unten rechts klein die Versionsnummer\n\n## Installieren\n\n`Villora-1.17.apk` auf dem Handy herunterladen (ab Android 7.0) und öffnen. Eine ältere Version wird dabei aktualisiert, der Spielstand sollte erhalten bleiben.\n\nSHA-256: `39d31eea5624e929479981c7e2661b44afd554a33fa3f00eb151fa3b66d1b5e6`\n",
+  "assets": [
+    {
+      "name": "Villora-1.17.apk",
+      "browser_download_url": "https://github.com/Dominion0815/Villora/releases/download/v1.17/Villora-1.17.apk",
+      "size": 709935,
+      "digest": "sha256:39d31eea5624e929479981c7e2661b44afd554a33fa3f00eb151fa3b66d1b5e6"
+    }
+  ]
+}
