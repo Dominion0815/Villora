@@ -29,6 +29,8 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Nachbardörfer im selben WLAN](bilder/zusammen.jpg)
 
+![Zu Besuch im Nachbardorf](bilder/besuch.jpg)
+
 ## Das steckt drin
 
 - 42 Gebäude, 23 Waren und 8 Dekorationen
@@ -37,7 +39,7 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 - Automatisches Speichern, drei eigene Speicherplätze und das Dorf als Datei zum Sichern und Mitnehmen
 - Hilfen beim Bauen: gute Plätze zeigen, Schritt zurücknehmen, Engpässe erklärt
 - Tageszeiten, Jahreszeiten und Wetter
-- Zusammen spielen: 2 bis 4 Geräte im selben WLAN oder Hotspot, mit Warenpaketen und gemeinsamen Zielen
+- Zusammen spielen: 2 bis 4 Geräte im selben WLAN oder Hotspot, mit Besuchen, Tausch, gemeinsamem Bauwerk und Festen
 - Komplett offline spielbar, Internet nur für die Suche nach Updates (abschaltbar)
 - 15 Sprachen, automatisch nach Gerätesprache: Englisch, Chinesisch, Hindi, Spanisch, Arabisch, Französisch, Bengalisch,
   Portugiesisch, Russisch, Indonesisch, Urdu, Deutsch, Japanisch, Marathi und Vietnamesisch
