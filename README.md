@@ -34,7 +34,8 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 - 42 Gebäude, 23 Waren und 8 Dekorationen
 - Geschichte in 8 Kapiteln und freies Spiel mit 4 Kartentypen
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
-- Automatisches Speichern und drei eigene Speicherplätze
+- Automatisches Speichern, drei eigene Speicherplätze und das Dorf als Datei zum Sichern und Mitnehmen
+- Hilfen beim Bauen: gute Plätze zeigen, Schritt zurücknehmen, Engpässe erklärt
 - Tageszeiten, Jahreszeiten und Wetter
 - Zusammen spielen: 2 bis 4 Geräte im selben WLAN oder Hotspot, mit Warenpaketen und gemeinsamen Zielen
 - Komplett offline spielbar, Internet nur für die Suche nach Updates (abschaltbar)
