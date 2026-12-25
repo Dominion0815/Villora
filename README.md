@@ -31,6 +31,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Zu Besuch im Nachbardorf](bilder/besuch.jpg)
 
+### Schönes für die Häuser
+
+![Der Dorfladen beliefert die Häuser](bilder/laden.jpg)
+
 ### Jeden Tag etwas Neues
 
 ![Ein Wanderhändler ist da](bilder/haendler.jpg)
@@ -39,7 +43,7 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ## Das steckt drin
 
-- 42 Gebäude, 23 Waren und 8 Dekorationen
+- 49 Gebäude, 28 Waren und 8 Dekorationen
 - Geschichte in 8 Kapiteln und freies Spiel mit 4 Kartentypen
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
 - Kleine Ereignisse im Dorf und jeden Tag drei neue Aufgaben mit Belohnung
