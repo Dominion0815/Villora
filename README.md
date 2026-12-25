@@ -25,6 +25,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 | ![Nacht](bilder/nacht.jpg)<br>Nacht | ![Dorffest am Abend](bilder/fest.jpg)<br>Dorffest am Abend |
 | ![Baumenü](bilder/bauen.jpg)<br>Baumenü | ![Markt mit Ballonhändler](bilder/markt.jpg)<br>Markt mit Ballonhändler |
 
+### Zusammen spielen im selben WLAN
+
+![Nachbardörfer im selben WLAN](bilder/zusammen.jpg)
+
 ## Das steckt drin
 
 - 42 Gebäude, 23 Waren und 8 Dekorationen
@@ -32,6 +36,7 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 - Hafen, Schiffe und Expeditionen, Markt mit Ballonhändler, Wirtshaus und Feste
 - Automatisches Speichern und drei eigene Speicherplätze
 - Tageszeiten, Jahreszeiten und Wetter
+- Zusammen spielen: 2 bis 4 Geräte im selben WLAN oder Hotspot, mit Warenpaketen und gemeinsamen Zielen
 - Komplett offline spielbar, Internet nur für die Suche nach Updates (abschaltbar)
 - 15 Sprachen, automatisch nach Gerätesprache: Englisch, Chinesisch, Hindi, Spanisch, Arabisch, Französisch, Bengalisch,
   Portugiesisch, Russisch, Indonesisch, Urdu, Deutsch, Japanisch, Marathi und Vietnamesisch
@@ -39,4 +44,4 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 ## In English
 
 Villora is a cozy, peaceful settlement builder for Android with hand-painted 90s PC style graphics. No war, no time pressure,
-playable offline (the internet is only used to look for updates), 15 languages. [Download the latest APK](https://tny.lv/villora) (Android 7.0+).
+playable offline (the internet is only used to look for updates), 2 to 4 neighbours in the same Wi-Fi, 15 languages. [Download the latest APK](https://tny.lv/villora) (Android 7.0+).
