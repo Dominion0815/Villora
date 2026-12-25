@@ -51,6 +51,10 @@ der Spielstand sollte erhalten bleiben. Was neu ist, steht bei jeder Version unt
 
 ![Eine Person wird durchs Dorf begleitet](bilder/bewohner.jpg)
 
+### Feste der Jahreszeiten
+
+![Blütenfest, Sommerfest, Erntedank und Lichterfest](bilder/feste.jpg)
+
 ### Jeden Tag etwas Neues
 
 ![Ein Wanderhändler ist da](bilder/haendler.jpg)
